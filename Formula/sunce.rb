@@ -1,14 +1,14 @@
 class Sunce < Formula
-  desc "High-performance command-line solar position calculator"
+  desc "Streaming solar position and event calculations with a scripting-friendly CLI"
   homepage "https://github.com/klausbrunner/sunce"
-  version "0.5.1"
+  version "0.5.2"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/klausbrunner/sunce/releases/download/v0.5.1/sunce-aarch64-apple-darwin.tar.zst"
-    sha256 "e099a3a4ccb164611ba61afca3d2a442c62b6cdda82814a1c7d5fca2f40865de"
+    url "https://github.com/klausbrunner/sunce/releases/download/v0.5.2/sunce-aarch64-apple-darwin.tar.zst"
+    sha256 "3a049e179df5e67ec1615c9c78231f2f6c6419e86cc1f1af88d4e9af0248be60"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/klausbrunner/sunce/releases/download/v0.5.1/sunce-x86_64-unknown-linux-gnu.tar.zst"
-    sha256 "42eefec0e81730c877d12bec736b453fc97accaf1d61c0b86dca8400a41a1625"
+    url "https://github.com/klausbrunner/sunce/releases/download/v0.5.2/sunce-x86_64-unknown-linux-gnu.tar.zst"
+    sha256 "4d37ff5ae8fb8e05b99633bc8de3b7775e9de7d98b6c3b2d238ecf63bf7d1b6c"
   end
   license "MIT"
 
